@@ -334,6 +334,15 @@ $script:sonido = NuevoSonido
 Add-Type -WarningAction SilentlyContinue -ReferencedAssemblies System.Windows.Forms -TypeDefinition @'
 public class AvisoForm : System.Windows.Forms.Form {
     protected override bool ShowWithoutActivation { get { return true; } }
+    // Siempre encima pero sin robar el foco. La propiedad TopMost de WinForms
+    // activa la ventana al mostrarla, por eso se usan los estilos de Windows.
+    protected override System.Windows.Forms.CreateParams CreateParams {
+        get {
+            System.Windows.Forms.CreateParams cp = base.CreateParams;
+            cp.ExStyle |= 0x08000000 | 0x00000008 | 0x00000080; // NOACTIVATE | TOPMOST | TOOLWINDOW
+            return cp;
+        }
+    }
 }
 '@
 
@@ -354,7 +363,6 @@ function Avisar($titulo, $texto, $enlace, $estado = '') {
     $f = New-Object AvisoForm
     $f.FormBorderStyle = 'None'
     $f.StartPosition = 'Manual'
-    $f.TopMost = $true
     $f.ShowInTaskbar = $false
     $f.Size = New-Object System.Drawing.Size(380, 140)
     $f.BackColor = Col 30 34 42
