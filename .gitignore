@@ -1,0 +1,5 @@
+# Datos privados: nunca se suben
+config.json
+actividad.json
+*.zip
+LEEME.txt

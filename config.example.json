@@ -1,0 +1,9 @@
+{
+  "token": "PASTE_YOUR_TOKEN_HERE",
+  "repos": ["owner/repository"],
+  "segundos": 60,
+  "ignorarUsuarios": [],
+  "incluirBots": false,
+  "sonido": true,
+  "idioma": "auto"
+}
