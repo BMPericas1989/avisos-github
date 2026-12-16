@@ -98,6 +98,10 @@ Everything runs on your PC. Your token is only sent to `api.github.com`.
 
 Translations are welcome: add a language to the `$S` table at the top of `avisos-github.ps1` and a `README.xx.md`. Pull requests are open.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 [MIT](LICENSE)

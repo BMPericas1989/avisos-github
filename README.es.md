@@ -98,6 +98,10 @@ Todo se ejecuta en tu PC. El token solo se envía a `api.github.com`.
 
 Las traducciones son bienvenidas: añade un idioma a la tabla `$S` al principio de `avisos-github.ps1` y un `README.xx.md`. Los pull requests están abiertos.
 
+## Cambios
+
+Consulta [CHANGELOG.es.md](CHANGELOG.es.md).
+
 ## Licencia
 
 [MIT](LICENSE)
